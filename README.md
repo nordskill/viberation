@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" alt="Viberation. Talk instead of typing." width="100%">
+  <img src="images/viberation-banner.jpg" alt="Viberation. Talk instead of typing." width="100%">
 </p>
 
 # Viberation
