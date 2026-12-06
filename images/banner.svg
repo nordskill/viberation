@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-label="Viberation. Talk instead of typing.">
+    <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b1728"/>
+            <stop offset="0.62" stop-color="#151220"/>
+            <stop offset="1" stop-color="#0a0a0f"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#ff4d9d" stop-opacity="0.34"/>
+            <stop offset="0.55" stop-color="#9d6bff" stop-opacity="0.1"/>
+            <stop offset="1" stop-color="#9d6bff" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f5cf5a"/>
+            <stop offset="0.42" stop-color="#ff9b54"/>
+            <stop offset="1" stop-color="#ff4d9d"/>
+        </linearGradient>
+        <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#f5cf5a"/>
+            <stop offset="0.3" stop-color="#ff9b54"/>
+            <stop offset="0.65" stop-color="#ff4d9d"/>
+            <stop offset="1" stop-color="#9d6bff"/>
+        </linearGradient>
+        <linearGradient id="floor-fade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+            <stop offset="0.35" stop-color="#fff" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+        </linearGradient>
+        <mask id="floor-mask">
+            <rect x="0" y="286" width="1280" height="114" fill="url(#floor-fade)"/>
+        </mask>
+        <!-- Wavy cutouts, widening towards the bottom, as in the app's logo. -->
+        <mask id="waves">
+            <rect x="120" y="40" width="300" height="300" fill="#fff"/>
+            <g fill="none" stroke="#000">
+                <path stroke-width="11" d="M110 196q21.5-23 43 0t43 0 43 0 43 0 43 0 43 0 43 0"/>
+                <path stroke-width="15" d="M110 231q21.5-23 43 0t43 0 43 0 43 0 43 0 43 0 43 0"/>
+                <path stroke-width="19" d="M110 268q21.5-23 43 0t43 0 43 0 43 0 43 0 43 0 43 0"/>
+            </g>
+        </mask>
+        <clipPath id="frame">
+            <rect width="1280" height="400" rx="28"/>
+        </clipPath>
+        <!-- The sun sets behind the horizon. -->
+        <clipPath id="above-horizon">
+            <rect width="1280" height="286"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#frame)">
+        <rect width="1280" height="400" fill="url(#sky)"/>
+        <circle cx="268" cy="184" r="250" fill="url(#glow)"/>
+
+        <!-- The neon floor, receding towards the horizon. -->
+        <g mask="url(#floor-mask)" fill="none" stroke="#ff4d9d" stroke-width="1.4" opacity="0.5">
+            <path d="M0 290h1280M0 297h1280M0 307h1280M0 321h1280M0 341h1280M0 369h1280"/>
+            <path d="M640 286L-1100 400M640 286L-760 400M640 286L-440 400M640 286L-160 400M640 286L90 400M640 286L310 400M640 286L490 400M640 286L640 400M640 286L790 400M640 286L970 400M640 286L1190 400M640 286L1440 400M640 286L1720 400M640 286L2040 400M640 286L2380 400"/>
+        </g>
+        <rect x="0" y="285" width="1280" height="2" fill="url(#sunset)" opacity="0.55"/>
+
+        <g clip-path="url(#above-horizon)">
+            <circle cx="268" cy="184" r="118" fill="url(#sun)" mask="url(#waves)"/>
+        </g>
+
+        <g font-family="Bahnschrift, 'DIN Alternate', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+            <text x="470" y="186" font-size="84" font-weight="700" textLength="700" lengthAdjust="spacing" fill="#a9a5bd"><tspan fill="url(#sunset)">VIBE</tspan>RATION</text>
+            <text x="474" y="244" font-size="31" font-weight="400" fill="#dddae7">Talk instead of typing.</text>
+        </g>
+    </g>
+</svg>
