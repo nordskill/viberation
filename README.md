@@ -4,7 +4,7 @@
 
 # Viberation
 
-**Talk instead of typing.** Hold two keys, say what you want to write, let go. Your words appear right where your cursor is: in an email, a chat, a document, anywhere you can type.
+[Viberation](https://viberation.net/) is a free offline voice typing app for Windows and Mac. Hold two keys, speak, and let go. Your words appear right where your cursor is, whether you’re writing an email, a chat message, or a document.
 
 <p align="center">
   <a href="https://github.com/nordskill/viberation/releases/latest/download/viberation.exe"><img src="images/download-windows.svg" alt="Download for Windows" height="60"></a>
