@@ -6,7 +6,7 @@
 
 **Voice typing that knows your language before you speak.**
 
-Dictate an email in English, switch your keyboard to Ukrainian and say “До завтра”. [Viberation](https://viberation.net/) follows your keyboard layout, so the speech model doesn’t have to guess the language from a two-word reply.
+Dictate an email in one language, then switch your keyboard to chat with a friend in a messaging app. [Viberation](https://viberation.net/) follows your keyboard layout, so the speech model doesn't have to guess the language from a two-word reply. Even models without automatic language detection can keep up. Free, unlimited offline voice typing for Windows and Apple Silicon Macs. No account required.
 
 Dictate offline for free on Windows and Mac. No account, subscription or word limits.
 
